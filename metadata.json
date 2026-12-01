@@ -1,0 +1,6 @@
+{
+  "name": "Phiro — 3D Furniture CGI, Digital Twins & Visual Asset Platform",
+  "description": "Redesigned Danish CGI visualization platform for Phiro featuring a 120,000-asset virtualized media library, Canvas 360-degree render viewer, real-time Three.js PBR configurator, and unified React/Jinja2 design system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
